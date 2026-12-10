@@ -1,25 +1,17 @@
-### Getting Started
-- [Home](Home)
-- [Installation](Installation)
-- [Configuration](Configuration)
+**XaliCrates**
 
-### Guides
-- [Crates and Rewards](Crates-and-Rewards)
-- [Animations and Effects](Animations-and-Effects)
-- [Web Editor and Migration](Web-Editor-and-Migration)
+Docs moved to [wiki.xalitoria.com](https://wiki.xalitoria.com/xali-crates/).
 
-### Reference
-- [Commands and Permissions](Commands-and-Permissions)
-- [Placeholders](Placeholders)
-- [Troubleshooting](Troubleshooting)
+- [Overview](https://wiki.xalitoria.com/xali-crates/)
+- [Installation](https://wiki.xalitoria.com/xali-crates/installation/)
+- [Configuration](https://wiki.xalitoria.com/xali-crates/configuration/)
+- [Crates and Rewards](https://wiki.xalitoria.com/xali-crates/crates-and-rewards/)
+- [Animations and Effects](https://wiki.xalitoria.com/xali-crates/animations-and-effects/)
+- [Web Editor and Migration](https://wiki.xalitoria.com/xali-crates/web-editor-and-migration/)
+- [Commands and Permissions](https://wiki.xalitoria.com/xali-crates/commands-and-permissions/)
+- [Placeholders](https://wiki.xalitoria.com/xali-crates/placeholders/)
+- [Public API](https://wiki.xalitoria.com/xali-crates/public-api/)
+- [Extensions](https://wiki.xalitoria.com/xali-crates/extensions/)
+- [Troubleshooting](https://wiki.xalitoria.com/xali-crates/troubleshooting/)
 
-### Developers
-- [Public API](Public-API)
-- [Extensions](Extensions)
-
-### Links
-- [Repository](https://github.com/Xalitoria/xali-crates)
-- [README](https://github.com/Xalitoria/xali-crates/blob/main/README.md)
-- [Web Editor](https://crate.xali.to)
-- [Releases](https://github.com/Xalitoria/xali-crates/releases)
-- [Issues](https://github.com/Xalitoria/xali-crates/issues)
+[XaliCrates Web Editor](https://crate.xali.to)
